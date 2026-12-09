@@ -8,4 +8,4 @@
 | Reviewer / review evidence | pending review |
 | Merge result | pending merge |
 | Affected files | session2/traceability-note.md |
-| Verification | how you checked the acceptance criteria |
+| Verification | Check that session2/traceability-note.md exists on main, that all required fields are present, and that the PR closes issue #1. |
