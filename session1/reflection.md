@@ -1,26 +1,25 @@
 # Session 1 Reflection
 
 ## Q1. Why is a commit history useful when maintaining software?
-A commit history records every change with a message, author and date, so I can find when and why something changed. For example, if a bug appeared in the README or notes, I could use git log to see my commits "Add README for SCM evidence repository", "Add student name to README" and "Add .gitignore" and check which one introduced it. Because each commit is small and has a clear message, I can compare versions with git diff or go back to a good state. This saves time during maintenance because I do not have to guess what happened.
+A commit history shows what changed, when and why. If a bug appears, I can check the commits one by one to find which change caused it. For example, my commits "Add README for SCM evidence repository", "Add student name to README" and "Add .gitignore" each changed one thing, so a problem is easy to find. I can also go back to an older version if needed.
 
-## Q2. Explain the difference between Git and GitHub
-Git is the version control program that runs on my computer and stores the history in the local repository. GitHub is an online service that hosts Git repositories and adds collaboration features such as pull requests and issues. My exercise repository was created by GitHub Skills and lives on GitHub, where I used the browser to branch, commit and merge. My scm-lab-evidence repository was first created locally with git init and then published to GitHub with git remote add and git push.
+## Q2. What is the difference between Git and GitHub?
+Git is the tool on my computer that saves my project history. GitHub is a website that stores Git repositories online and lets people work together. My exercise repository skills-introduction-to-github was created on GitHub and I used the website for it. My scm-lab-evidence repository started on my computer with git init, then I pushed it to GitHub.
 
-## Q3. In the GitHub Skills exercise you worked on a branch and used a pull request instead of changing main directly. What risk does this reduce?
-Working on a branch keeps unfinished or wrong changes away from main, so main stays stable. The pull request lets someone review the change and the bot or team check it before it is merged. This reduces the risk of breaking the main version and makes it easy to see exactly what changed and why. If the change is bad, it can be fixed or discarded without affecting main.
+## Q3. What risk does a branch and pull request reduce?
+A branch keeps my changes away from main until they are ready. A pull request lets someone check the changes before they are merged. This lowers the risk of putting a mistake into main. If the change is wrong, I can fix it or delete the branch and main stays safe.
 
-## Q4. State which of your commands changed only your computer and which changed GitHub.
-Only my computer: git init, git status, git add, git commit, git diff, git log, git switch, git branch, git merge, git restore, git remote add and git clone (which copies from GitHub but creates a local folder). GitHub was changed by git push, and by actions in the browser such as creating the repository and the pull requests in the exercise. git pull changed only my local copy, but it downloaded changes that were already on GitHub.
+## Q4. Which commands changed only my computer and which changed GitHub?
+These changed only my computer: git init, status, add, commit, diff, log, switch, branch, merge, restore, remote add, clone and pull. Git push changed GitHub, and so did actions on the website, like creating a repository or merging a pull request. Git pull only changes my computer, but it downloads what is already on GitHub.
 
 ## Concept table
-
-| Term | Definition in one sentence |
-| --- | --- |
-| Repository | The project folder together with its full history of changes. |
-| Working tree (working directory) | The files I see and edit on my computer, showing the current branch. |
-| Staging area (index) | The list of changes I have selected for the next commit. |
-| Commit | A saved snapshot of the project with a message, author and date. |
-| Branch | A movable pointer to a line of commits, used for parallel work. |
-| Merge | Combining the work of two branches into one. |
-| Remote | A copy of the repository on another server, for example origin on GitHub. |
-| Push / Pull / Clone | Push uploads my commits; pull downloads and integrates new commits; clone copies a remote repository for the first time. |
+| Term | My definition |
+|---|---|
+| Repository | A project folder that also keeps all its past changes. |
+| Working tree | The files I see and edit on my computer. |
+| Staging area | A waiting area for the changes I want in my next commit. |
+| Commit | A saved version of my project with a message. |
+| Branch | A separate line of work that does not touch main. |
+| Merge | Joining the changes of one branch into another. |
+| Remote | A copy of the repository on a server, like GitHub. |
+| Push / Pull / Clone | Push sends my commits to GitHub. Pull brings new commits from GitHub to my computer. Clone makes a copy of a GitHub repository on my computer. |
